@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, Mom</title>
+<!-- THE VIDEO LINK: change only the URL after "url=" on the next line. -->
+<meta http-equiv="refresh" content="0; url=https://www.youtube.com">
+<script>
+  // Backup redirect. Reads the link from the line above, so there is only one place to edit.
+  var VIDEO = document.querySelector('meta[http-equiv="refresh"]').content.split("url=")[1];
+  location.replace(VIDEO);
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+         background: #0b0b10; color: #f2f2f7; font: 18px/1.5 system-ui, sans-serif; text-align: center; }
+  a { color: #ff8fb1; }
+</style>
+</head>
+<body>
+  <p>Happy Birthday, Mom!<br><a id="v" href="/">Tap here to watch the video</a></p>
+  <script>document.getElementById("v").href = VIDEO;</script>
+</body>
+</html>
